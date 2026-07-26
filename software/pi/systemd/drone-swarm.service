@@ -1,0 +1,23 @@
+[Unit]
+Description=Drone dual-flow odometry and swarm coordinator
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+Group=pi
+WorkingDirectory=/opt/drone-power-hub/software/pi
+EnvironmentFile=-/etc/drone-swarm.env
+ExecStart=/opt/drone-power-hub/software/pi/.venv/bin/drone-swarm --config /etc/drone-swarm.toml
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/run/drone-swarm
+RuntimeDirectory=drone-swarm
+
+[Install]
+WantedBy=multi-user.target

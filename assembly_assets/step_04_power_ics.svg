@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1768 1176" role="img"
+     aria-label="STEP 4: AO4407A and AZ1117 power devices">
+  <title>STEP 4: AO4407A and AZ1117 power devices</title>
+  <style>
+    .part-marker text {
+      fill: white;
+      font: 700 22px "Noto Sans JP", "Yu Gothic", sans-serif;
+    }
+  </style>
+  <image x="0" y="0" width="1768" height="1176"
+         href="../render_a3_top.png" xlink:href="../render_a3_top.png"/>
+  <rect x="304" y="212" width="1158" height="751" rx="8"
+        fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  
+  <g class="part-marker">
+    <circle cx="500.3" cy="603.1" r="48" fill="#ff006e"
+            fill-opacity="0.13" stroke="#ff006e" stroke-width="8"/>
+    <line x1="500.3" y1="543.1" x2="500.3" y2="555.1"
+          stroke="#ff006e" stroke-width="5"/>
+    <rect x="422.8" y="511.1" width="155.0" height="34"
+          rx="12" fill="#102133" stroke="#ff006e" stroke-width="3"/>
+    <text x="500.3" y="535.1"
+          text-anchor="middle">Q4  dot ↗</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="500.3" cy="809.1" r="48" fill="#ff006e"
+            fill-opacity="0.13" stroke="#ff006e" stroke-width="8"/>
+    <line x1="500.3" y1="749.1" x2="500.3" y2="761.1"
+          stroke="#ff006e" stroke-width="5"/>
+    <rect x="422.8" y="717.1" width="155.0" height="34"
+          rx="12" fill="#102133" stroke="#ff006e" stroke-width="3"/>
+    <text x="500.3" y="741.1"
+          text-anchor="middle">Q5  dot ↙</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1242.3" cy="720.1" r="52" fill="#3a86ff"
+            fill-opacity="0.13" stroke="#3a86ff" stroke-width="8"/>
+    <line x1="1242.3" y1="656.1" x2="1242.3" y2="668.1"
+          stroke="#3a86ff" stroke-width="5"/>
+    <rect x="1157.3" y="624.1" width="170.0" height="34"
+          rx="12" fill="#102133" stroke="#3a86ff" stroke-width="3"/>
+    <text x="1242.3" y="648.1"
+          text-anchor="middle">U1  pin1 ↘</text>
+  </g>
+</svg>

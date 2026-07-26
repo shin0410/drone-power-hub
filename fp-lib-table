@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "drone_hub")(type "KiCad")(uri "${KIPRJMOD}/drone_hub.pretty")(options "")(descr "project wire pads"))
+)

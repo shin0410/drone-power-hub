@@ -1,0 +1,814 @@
+** Drc report for drone_power_hub.kicad_pcb **
+** Created on 2026-07-13T09:13:20 **
+** Report includes: Errors, Warnings **
+
+** Found 199 DRC violations **
+[npth_inside_courtyard]: NPTH inside courtyard
+    Local override; warning
+    @(102.0000 mm, 94.0000 mm): NPTH pad of H5
+    @(104.7000 mm, 89.0000 mm): Footprint J1
+[npth_inside_courtyard]: NPTH inside courtyard
+    Local override; warning
+    @(118.0000 mm, 124.0000 mm): NPTH pad of H7
+    @(121.4000 mm, 121.6000 mm): Footprint D3
+[npth_inside_courtyard]: NPTH inside courtyard
+    Local override; warning
+    @(118.0000 mm, 124.0000 mm): NPTH pad of H7
+    @(109.0000 mm, 124.8000 mm): Footprint J3
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(141.0700 mm, 103.6000 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.9500 mm, 103.4450 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.9900 mm, 103.4950 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(141.0300 mm, 103.5470 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.8300 mm, 103.3040 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.8700 mm, 103.3490 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.9100 mm, 103.3960 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(141.1100 mm, 103.6560 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(141.1500 mm, 103.7130 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(147.9000 mm, 122.1000 mm): Circle of H12 on F.Silkscreen
+    @(153.5000 mm, 121.6000 mm): PCB text 'FLOW_REAR (XIAO2)' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(131.0000 mm, 123.0000 mm): PCB text 'FLOW_FRONT (XIAO1)' on F.Silkscreen
+    @(133.2100 mm, 123.2500 mm): Segment of D4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(160.0000 mm, 115.8000 mm): PCB text 'AUX' on F.Silkscreen
+    @(161.8500 mm, 115.9100 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(168.6975 mm, 100.0100 mm): Segment of Q2 on F.Silkscreen
+    @(168.0000 mm, 99.0000 mm): PCB text 'I2C SENS' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(167.1775 mm, 96.8900 mm): Segment of Q2 on F.Silkscreen
+    @(168.0000 mm, 99.0000 mm): PCB text 'I2C SENS' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.7500 mm, 106.0000 mm): Circle of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.7500 mm, 106.0000 mm): Circle of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.7500 mm, 101.9200 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.8300 mm, 101.9210 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.8700 mm, 101.9220 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(137.9100 mm, 101.9230 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.9500 mm, 101.9250 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(137.9900 mm, 101.9270 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.0300 mm, 101.9300 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.0700 mm, 101.9320 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.1100 mm, 101.9360 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.7900 mm, 101.9200 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.3900 mm, 101.9700 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.4700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.5100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.5500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(138.5900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.4300 mm, 101.9770 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.6300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(138.6700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(138.7100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(138.3500 mm, 101.9640 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.3100 mm, 101.9580 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.2700 mm, 101.9530 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(138.7500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(138.7900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.8300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.8700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.9100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.9500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.9500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.9900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.1100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.1500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.1900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.2300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.2700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.3100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.3500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.3900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.4300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.4700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.5100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.5500 mm, 103.0180 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.5900 mm, 103.0550 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.6300 mm, 103.0940 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.6700 mm, 103.1330 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+    @(140.7100 mm, 103.1740 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.7500 mm, 103.2160 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.7900 mm, 103.2590 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.1100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.1500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(139.1900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.3500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.3900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(139.4300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.4700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(139.5100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.5500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.2300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(139.2700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.3100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(139.5900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.6300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.6700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.7100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.7500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.7900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.8300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.8700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(139.9100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.9500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.9900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(140.0700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.1100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.1900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.2300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.2700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(140.3100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.3500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.3900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.4300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+    @(140.4700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.5100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.5500 mm, 103.0180 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.5900 mm, 103.0550 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.9900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.0300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 109.3000 mm): PCB text 'drone_power_hub A3' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.0300 mm, 101.9300 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.0700 mm, 101.9320 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.1100 mm, 101.9360 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.1500 mm, 101.9390 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.1900 mm, 101.9440 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.8300 mm, 101.9210 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.8700 mm, 101.9220 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.9100 mm, 101.9230 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.9500 mm, 101.9250 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.9900 mm, 101.9270 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.3900 mm, 101.9700 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.3100 mm, 101.9580 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.3500 mm, 101.9640 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.2300 mm, 101.9480 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.2700 mm, 101.9530 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.0300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.0700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.1100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.1500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+    @(139.1900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.3500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.3900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.4300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.4700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.5100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.7900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.8300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.8700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.9100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.9500 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.9900 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.2300 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.2700 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(139.3100 mm, 107.0400 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.7500 mm, 101.9200 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(137.7900 mm, 101.9200 mm): Segment of C3 on F.Silkscreen
+    @(140.0000 mm, 107.7000 mm): PCB text '2S LiHV ONLY / NO ESC CURRENT' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(144.0000 mm, 81.0000 mm): PCB text 'TO FC: RX->FC-RX TX->FC-TX' on F.Silkscreen
+    @(138.5400 mm, 81.4000 mm): PCB text 'RX' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(141.0800 mm, 81.4000 mm): PCB text 'TX' on F.Silkscreen
+    @(144.0000 mm, 81.0000 mm): PCB text 'TO FC: RX->FC-RX TX->FC-TX' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(144.0000 mm, 81.4000 mm): PCB text 'G' on F.Silkscreen
+    @(144.0000 mm, 81.0000 mm): PCB text 'TO FC: RX->FC-RX TX->FC-TX' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(144.0000 mm, 81.0000 mm): PCB text 'TO FC: RX->FC-RX TX->FC-TX' on F.Silkscreen
+    @(146.5400 mm, 81.4000 mm): PCB text '5V' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(138.5000 mm, 92.5000 mm): Circle of H10 on F.Silkscreen
+    @(136.0000 mm, 93.5000 mm): PCB text 'UART1 (FRONT)' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(125.4000 mm, 118.7000 mm): Circle of H11 on F.Silkscreen
+    @(124.9100 mm, 119.9500 mm): Segment of D3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(125.4000 mm, 118.7000 mm): Circle of H11 on F.Silkscreen
+    @(124.9100 mm, 123.2500 mm): Segment of D3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(131.0000 mm, 123.0000 mm): PCB text 'FLOW_FRONT (XIAO1)' on F.Silkscreen
+    @(133.2100 mm, 123.2500 mm): Segment of D4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(113.0000 mm, 87.2000 mm): PCB text 'RPi Zero2W' on F.Silkscreen
+    @(116.5000 mm, 88.6000 mm): Circle of H8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 基板の設定のシルクスクリーンの制約; warning
+    @(115.0500 mm, 116.2500 mm): Rectangle of Q5 on F.Silkscreen
+    @(112.0000 mm, 120.6000 mm): PCB text '5V IN FROM UBEC' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(143.0000 mm, 114.9000 mm): PCB text 'ID' on F.Silkscreen
+    @(142.0000 mm, 114.0000 mm): PTH pad 1 [GND] of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(153.5000 mm, 121.6000 mm): PCB text 'FLOW_REAR (XIAO2)' on F.Silkscreen
+    @(147.9000 mm, 122.1000 mm): NPTH pad of H12
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(168.0000 mm, 99.0000 mm): PCB text 'I2C SENS' on F.Silkscreen
+    @(168.8750 mm, 98.4500 mm): Pad 3 [BLUE_SW] of Q2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(168.0000 mm, 99.0000 mm): PCB text 'I2C SENS' on F.Silkscreen
+    @(167.0000 mm, 97.5000 mm): Pad 1 [Q2_G] of Q2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(136.0000 mm, 93.5000 mm): PCB text 'UART1 (FRONT)' on F.Silkscreen
+    @(138.5000 mm, 92.5000 mm): NPTH pad of H10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(149.0000 mm, 87.0000 mm): PCB text 'UART2 (REAR)' on F.Silkscreen
+    @(152.0000 mm, 87.0000 mm): Pad 1 [LED_RED_CTRL] of R7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(166.0000 mm, 85.9000 mm): PCB text 'RULE LED' on F.Silkscreen
+    @(163.5000 mm, 86.0000 mm): Pad 1 [+5V] of R11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(166.0000 mm, 85.9000 mm): PCB text 'RULE LED' on F.Silkscreen
+    @(165.5000 mm, 86.0000 mm): Pad 2 [RED_5V] of R11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(109.9500 mm, 106.9500 mm): Rectangle of Q4 on F.Silkscreen
+    @(111.8650 mm, 102.5250 mm): Pad 3 [VBAT_F] of Q4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(109.9500 mm, 106.9500 mm): Rectangle of Q4 on F.Silkscreen
+    @(113.1350 mm, 102.5250 mm): Pad 3 [VBAT_F] of Q4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(109.9500 mm, 106.9500 mm): Rectangle of Q4 on F.Silkscreen
+    @(110.5950 mm, 102.5250 mm): Pad 3 [VBAT_F] of Q4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(109.9500 mm, 106.9500 mm): Rectangle of Q4 on F.Silkscreen
+    @(114.4050 mm, 102.5250 mm): Pad 3 [VBAT_F] of Q4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(109.9500 mm, 106.9500 mm): Rectangle of Q4 on F.Silkscreen
+    @(110.5950 mm, 107.4750 mm): Pad 2 [VIN_P] of Q4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(109.9500 mm, 106.9500 mm): Rectangle of Q4 on F.Silkscreen
+    @(111.8650 mm, 107.4750 mm): Pad 2 [VIN_P] of Q4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(109.9500 mm, 106.9500 mm): Rectangle of Q4 on F.Silkscreen
+    @(113.1350 mm, 107.4750 mm): Pad 2 [VIN_P] of Q4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(109.9500 mm, 106.9500 mm): Rectangle of Q4 on F.Silkscreen
+    @(114.4050 mm, 107.4750 mm): Pad 1 [Q4_G] of Q4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(102.0000 mm, 94.0000 mm): Circle of H5 on F.Silkscreen
+    @(104.7000 mm, 95.0000 mm): PTH pad 2 [GND] of J1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.0500 mm, 116.2500 mm): Rectangle of Q5 on F.Silkscreen
+    @(114.4050 mm, 115.7250 mm): Pad 2 [+5V] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.0500 mm, 116.2500 mm): Rectangle of Q5 on F.Silkscreen
+    @(113.1350 mm, 115.7250 mm): Pad 2 [+5V] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.0500 mm, 116.2500 mm): Rectangle of Q5 on F.Silkscreen
+    @(110.5950 mm, 115.7250 mm): Pad 1 [Q5_G] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.0500 mm, 116.2500 mm): Rectangle of Q5 on F.Silkscreen
+    @(111.8650 mm, 115.7250 mm): Pad 2 [+5V] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.0500 mm, 116.2500 mm): Rectangle of Q5 on F.Silkscreen
+    @(114.4050 mm, 120.6750 mm): Pad 3 [5V_IN] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.0500 mm, 116.2500 mm): Rectangle of Q5 on F.Silkscreen
+    @(113.1350 mm, 120.6750 mm): Pad 3 [5V_IN] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.0500 mm, 116.2500 mm): Rectangle of Q5 on F.Silkscreen
+    @(111.8650 mm, 120.6750 mm): Pad 3 [5V_IN] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(115.0500 mm, 116.2500 mm): Rectangle of Q5 on F.Silkscreen
+    @(110.5950 mm, 120.6750 mm): Pad 3 [5V_IN] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.0000 mm, 120.6000 mm): PCB text '5V IN FROM UBEC' on F.Silkscreen
+    @(110.5950 mm, 120.6750 mm): Pad 3 [5V_IN] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.0000 mm, 120.6000 mm): PCB text '5V IN FROM UBEC' on F.Silkscreen
+    @(111.8650 mm, 120.6750 mm): Pad 3 [5V_IN] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.0000 mm, 120.6000 mm): PCB text '5V IN FROM UBEC' on F.Silkscreen
+    @(113.1350 mm, 120.6750 mm): Pad 3 [5V_IN] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(112.0000 mm, 120.6000 mm): PCB text '5V IN FROM UBEC' on F.Silkscreen
+    @(114.4050 mm, 120.6750 mm): Pad 3 [5V_IN] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(117.4000 mm, 124.8000 mm): PCB text '-' on F.Silkscreen
+    @(118.0000 mm, 124.0000 mm): NPTH pad of H7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 92.0000 mm): PCB text 'J5: TO_FC_RX -> FC RX PAD / TO_FC_TX -> FC TX PAD' on B.Silkscreen
+    @(138.5000 mm, 92.5000 mm): NPTH pad of H10
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 95.5000 mm): PCB text 'RED LED FAILS ON: GPIO HIGH = RED OFF (INVERTED)' on B.Silkscreen
+    @(141.1600 mm, 96.5000 mm): PTH pad 5 [X1_RX] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 102.5000 mm): PCB text '3V3 ON-BOARD LDO (PI 3V3 NOT CONNECTED)' on B.Silkscreen
+    @(143.0000 mm, 103.0000 mm): PTH pad 1 [GND] of TP3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 95.5000 mm): PCB text 'RED LED FAILS ON: GPIO HIGH = RED OFF (INVERTED)' on B.Silkscreen
+    @(136.0800 mm, 96.5000 mm): PTH pad 3 [GND] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 95.5000 mm): PCB text 'RED LED FAILS ON: GPIO HIGH = RED OFF (INVERTED)' on B.Silkscreen
+    @(133.5400 mm, 96.5000 mm): PTH pad 2 [+5V] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 95.5000 mm): PCB text 'RED LED FAILS ON: GPIO HIGH = RED OFF (INVERTED)' on B.Silkscreen
+    @(131.0000 mm, 96.5000 mm): PTH pad 1 [+3V3] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 92.0000 mm): PCB text 'J5: TO_FC_RX -> FC RX PAD / TO_FC_TX -> FC TX PAD' on B.Silkscreen
+    @(125.1500 mm, 91.0000 mm): NPTH pad of H9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 95.5000 mm): PCB text 'RED LED FAILS ON: GPIO HIGH = RED OFF (INVERTED)' on B.Silkscreen
+    @(138.6200 mm, 96.5000 mm): PTH pad 4 [X1_TX] of J9
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 102.5000 mm): PCB text '3V3 ON-BOARD LDO (PI 3V3 NOT CONNECTED)' on B.Silkscreen
+    @(129.2000 mm, 101.5000 mm): PTH pad 1 [VIN_P] of TP1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 116.5000 mm): PCB text 'FC IS POWERED FROM VBAT, NOT FROM THIS BOARD' on B.Silkscreen
+    @(149.6200 mm, 116.5400 mm): PTH pad 3 [ID0] of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 106.0000 mm): PCB text 'JP1/JP2 OPEN WHEN PI IS I2C MASTER' on B.Silkscreen
+    @(136.0000 mm, 106.0000 mm): PTH pad 1 [+5V] of C3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 106.0000 mm): PCB text 'JP1/JP2 OPEN WHEN PI IS I2C MASTER' on B.Silkscreen
+    @(139.5000 mm, 106.0000 mm): PTH pad 2 [GND] of C3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 113.0000 mm): PCB text 'ID SW ON=0: 00=A 01=B 10=C' on B.Silkscreen
+    @(142.0000 mm, 114.0000 mm): PTH pad 1 [GND] of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 116.5000 mm): PCB text 'FC IS POWERED FROM VBAT, NOT FROM THIS BOARD' on B.Silkscreen
+    @(142.0000 mm, 116.5400 mm): PTH pad 2 [GND] of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.0000 mm, 113.0000 mm): PCB text 'ID SW ON=0: 00=A 01=B 10=C' on B.Silkscreen
+    @(133.0000 mm, 112.0000 mm): PTH pad 1 [+5V] of TP2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1768 1176" role="img"
+     aria-label="STEP 3: AO3400A SOT-23 MOSFETs">
+  <title>STEP 3: AO3400A SOT-23 MOSFETs</title>
+  <style>
+    .part-marker text {
+      fill: white;
+      font: 700 22px "Noto Sans JP", "Yu Gothic", sans-serif;
+    }
+  </style>
+  <image x="0" y="0" width="1768" height="1176"
+         href="../render_a3_top.png" xlink:href="../render_a3_top.png"/>
+  <rect x="304" y="212" width="1158" height="751" rx="8"
+        fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  
+  <g class="part-marker">
+    <circle cx="1350.7" cy="360.5" r="30" fill="#00b4d8"
+            fill-opacity="0.13" stroke="#00b4d8" stroke-width="8"/>
+    <line x1="1350.7" y1="318.5" x2="1350.7" y2="330.5"
+          stroke="#00b4d8" stroke-width="5"/>
+    <rect x="1258.2" y="286.5" width="185.0" height="34"
+          rx="12" fill="#102133" stroke="#00b4d8" stroke-width="3"/>
+    <text x="1350.7" y="310.5"
+          text-anchor="middle">Q1  AO3400A</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1366.3" cy="500.9" r="30" fill="#00b4d8"
+            fill-opacity="0.13" stroke="#00b4d8" stroke-width="8"/>
+    <line x1="1366.3" y1="458.9" x2="1366.3" y2="470.9"
+          stroke="#00b4d8" stroke-width="5"/>
+    <rect x="1273.8" y="426.9" width="185.0" height="34"
+          rx="12" fill="#102133" stroke="#00b4d8" stroke-width="3"/>
+    <text x="1366.3" y="450.9"
+          text-anchor="middle">Q2  AO3400A</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1183.5" cy="391.7" r="30" fill="#00b4d8"
+            fill-opacity="0.13" stroke="#00b4d8" stroke-width="8"/>
+    <line x1="1183.5" y1="349.7" x2="1183.5" y2="361.7"
+          stroke="#00b4d8" stroke-width="5"/>
+    <rect x="1091.0" y="317.7" width="185.0" height="34"
+          rx="12" fill="#102133" stroke="#00b4d8" stroke-width="3"/>
+    <text x="1183.5" y="341.7"
+          text-anchor="middle">Q3  AO3400A</text>
+  </g>
+</svg>

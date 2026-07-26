@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1768 1176" role="img"
+     aria-label="STEP 2: 0805 resistors by value">
+  <title>STEP 2: 0805 resistors by value</title>
+  <style>
+    .part-marker text {
+      fill: white;
+      font: 700 22px "Noto Sans JP", "Yu Gothic", sans-serif;
+    }
+  </style>
+  <image x="0" y="0" width="1768" height="1176"
+         href="../render_a3_top.png" xlink:href="../render_a3_top.png"/>
+  <rect x="304" y="212" width="1158" height="751" rx="8"
+        fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  
+  <g class="part-marker">
+    <circle cx="1312.6" cy="306.6" r="25" fill="#f72585"
+            fill-opacity="0.13" stroke="#f72585" stroke-width="8"/>
+    <line x1="1312.6" y1="269.6" x2="1312.6" y2="281.6"
+          stroke="#f72585" stroke-width="5"/>
+    <rect x="1250.1" y="237.6" width="125.0" height="34"
+          rx="12" fill="#102133" stroke="#f72585" stroke-width="3"/>
+    <text x="1312.6" y="261.6"
+          text-anchor="middle">R11  0R</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1343.8" cy="415.9" r="25" fill="#f72585"
+            fill-opacity="0.13" stroke="#f72585" stroke-width="8"/>
+    <line x1="1343.8" y1="378.9" x2="1343.8" y2="390.9"
+          stroke="#f72585" stroke-width="5"/>
+    <rect x="1281.3" y="346.9" width="125.0" height="34"
+          rx="12" fill="#102133" stroke="#f72585" stroke-width="3"/>
+    <text x="1343.8" y="370.9"
+          text-anchor="middle">R12  0R</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1132.9" cy="322.2" r="25" fill="#ff7b00"
+            fill-opacity="0.13" stroke="#ff7b00" stroke-width="8"/>
+    <line x1="1132.9" y1="285.2" x2="1132.9" y2="297.2"
+          stroke="#ff7b00" stroke-width="5"/>
+    <rect x="1062.9" y="253.2" width="140.0" height="34"
+          rx="12" fill="#102133" stroke="#ff7b00" stroke-width="3"/>
+    <text x="1132.9" y="277.2"
+          text-anchor="middle">R7  100R</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1257.9" cy="462.7" r="25" fill="#ff7b00"
+            fill-opacity="0.13" stroke="#ff7b00" stroke-width="8"/>
+    <line x1="1257.9" y1="425.7" x2="1257.9" y2="437.7"
+          stroke="#ff7b00" stroke-width="5"/>
+    <rect x="1187.9" y="393.7" width="140.0" height="34"
+          rx="12" fill="#102133" stroke="#ff7b00" stroke-width="3"/>
+    <text x="1257.9" y="417.7"
+          text-anchor="middle">R8  100R</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="851.8" cy="751.3" r="25" fill="#ffd60a"
+            fill-opacity="0.13" stroke="#ffd60a" stroke-width="8"/>
+    <line x1="851.8" y1="714.3" x2="851.8" y2="726.3"
+          stroke="#ffd60a" stroke-width="5"/>
+    <rect x="781.8" y="682.3" width="140.0" height="34"
+          rx="12" fill="#102133" stroke="#ffd60a" stroke-width="3"/>
+    <text x="851.8" y="706.3"
+          text-anchor="middle">R5  220R</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1101.7" cy="681.1" r="25" fill="#ffd60a"
+            fill-opacity="0.13" stroke="#ffd60a" stroke-width="8"/>
+    <line x1="1101.7" y1="644.1" x2="1101.7" y2="656.1"
+          stroke="#ffd60a" stroke-width="5"/>
+    <rect x="1031.7" y="612.1" width="140.0" height="34"
+          rx="12" fill="#102133" stroke="#ffd60a" stroke-width="3"/>
+    <text x="1101.7" y="636.1"
+          text-anchor="middle">R6  220R</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="412.8" cy="579.7" r="25" fill="#2ec4b6"
+            fill-opacity="0.13" stroke="#2ec4b6" stroke-width="8"/>
+    <line x1="412.8" y1="542.7" x2="412.8" y2="554.7"
+          stroke="#2ec4b6" stroke-width="5"/>
+    <rect x="357.8" y="510.7" width="110.0" height="34"
+          rx="12" fill="#102133" stroke="#2ec4b6" stroke-width="3"/>
+    <text x="412.8" y="534.7"
+          text-anchor="middle">R1  1k</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1000.2" cy="356.6" r="25" fill="#38b000"
+            fill-opacity="0.13" stroke="#38b000" stroke-width="8"/>
+    <line x1="1000.2" y1="319.6" x2="1000.2" y2="331.6"
+          stroke="#38b000" stroke-width="5"/>
+    <rect x="937.7" y="287.6" width="125.0" height="34"
+          rx="12" fill="#102133" stroke="#38b000" stroke-width="3"/>
+    <text x="1000.2" y="311.6"
+          text-anchor="middle">R3  4k7</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1068.9" cy="356.6" r="25" fill="#38b000"
+            fill-opacity="0.13" stroke="#38b000" stroke-width="8"/>
+    <line x1="1068.9" y1="319.6" x2="1068.9" y2="331.6"
+          stroke="#38b000" stroke-width="5"/>
+    <rect x="1006.4" y="287.6" width="125.0" height="34"
+          rx="12" fill="#102133" stroke="#38b000" stroke-width="3"/>
+    <text x="1068.9" y="311.6"
+          text-anchor="middle">R4  4k7</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="820.5" cy="522.0" r="25" fill="#4361ee"
+            fill-opacity="0.13" stroke="#4361ee" stroke-width="8"/>
+    <line x1="820.5" y1="485.0" x2="820.5" y2="497.0"
+          stroke="#4361ee" stroke-width="5"/>
+    <rect x="750.5" y="453.0" width="140.0" height="34"
+          rx="12" fill="#102133" stroke="#4361ee" stroke-width="3"/>
+    <text x="820.5" y="477.0"
+          text-anchor="middle">R13  10k</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="895.5" cy="522.0" r="25" fill="#4361ee"
+            fill-opacity="0.13" stroke="#4361ee" stroke-width="8"/>
+    <line x1="895.5" y1="485.0" x2="895.5" y2="497.0"
+          stroke="#4361ee" stroke-width="5"/>
+    <rect x="825.5" y="453.0" width="140.0" height="34"
+          rx="12" fill="#102133" stroke="#4361ee" stroke-width="3"/>
+    <text x="895.5" y="477.0"
+          text-anchor="middle">R14  10k</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1273.5" cy="369.0" r="25" fill="#4361ee"
+            fill-opacity="0.13" stroke="#4361ee" stroke-width="8"/>
+    <line x1="1273.5" y1="332.0" x2="1273.5" y2="344.0"
+          stroke="#4361ee" stroke-width="5"/>
+    <rect x="1203.5" y="300.0" width="140.0" height="34"
+          rx="12" fill="#102133" stroke="#4361ee" stroke-width="3"/>
+    <text x="1273.5" y="324.0"
+          text-anchor="middle">R15  10k</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1195.4" cy="439.3" r="25" fill="#9b5de5"
+            fill-opacity="0.13" stroke="#9b5de5" stroke-width="8"/>
+    <line x1="1195.4" y1="402.3" x2="1195.4" y2="414.3"
+          stroke="#9b5de5" stroke-width="5"/>
+    <rect x="1125.4" y="370.3" width="140.0" height="34"
+          rx="12" fill="#102133" stroke="#9b5de5" stroke-width="3"/>
+    <text x="1195.4" y="394.3"
+          text-anchor="middle">R9  100k</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1304.8" cy="525.1" r="25" fill="#9b5de5"
+            fill-opacity="0.13" stroke="#9b5de5" stroke-width="8"/>
+    <line x1="1304.8" y1="488.1" x2="1304.8" y2="500.1"
+          stroke="#9b5de5" stroke-width="5"/>
+    <rect x="1227.3" y="456.1" width="155.0" height="34"
+          rx="12" fill="#102133" stroke="#9b5de5" stroke-width="3"/>
+    <text x="1304.8" y="480.1"
+          text-anchor="middle">R10  100k</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="586.2" cy="610.9" r="25" fill="#9b5de5"
+            fill-opacity="0.13" stroke="#9b5de5" stroke-width="8"/>
+    <line x1="586.2" y1="573.9" x2="586.2" y2="585.9"
+          stroke="#9b5de5" stroke-width="5"/>
+    <rect x="508.7" y="541.9" width="155.0" height="34"
+          rx="12" fill="#102133" stroke="#9b5de5" stroke-width="3"/>
+    <text x="586.2" y="565.9"
+          text-anchor="middle">R16  100k</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="437.8" cy="785.7" r="25" fill="#9b5de5"
+            fill-opacity="0.13" stroke="#9b5de5" stroke-width="8"/>
+    <line x1="437.8" y1="748.7" x2="437.8" y2="760.7"
+          stroke="#9b5de5" stroke-width="5"/>
+    <rect x="360.3" y="716.7" width="155.0" height="34"
+          rx="12" fill="#102133" stroke="#9b5de5" stroke-width="3"/>
+    <text x="437.8" y="740.7"
+          text-anchor="middle">R17  100k</text>
+  </g>
+</svg>

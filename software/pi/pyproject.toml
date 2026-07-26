@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drone-swarm"
+version = "0.1.0"
+description = "Dual optical-flow odometry and guarded swarm coordination for Raspberry Pi Zero 2 W"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pymavlink>=2.4.41",
+    "smbus2>=0.4.3",
+    "pyserial>=3.5",
+]
+
+[project.scripts]
+drone-swarm = "drone_swarm.main:main"
+drone-swarm-calibrate = "drone_swarm.calibrate:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
