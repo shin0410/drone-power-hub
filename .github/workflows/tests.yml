@@ -1,0 +1,35 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  host-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python unit tests
+        run: |
+          PYTHONPATH=software/pi/src \
+            python -m unittest discover -s software/pi/tests -v
+      - name: Pi end-to-end simulation
+        run: |
+          PYTHONPATH=software/pi/src \
+            python -m drone_swarm.main \
+              --config software/pi/config/example.toml \
+              --simulate --duration 1.2
+      - name: Native XIAO optical-flow algorithm test
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Werror \
+            -Isoftware/xiao_optical_flow/include \
+            software/xiao_optical_flow/src/optical_flow.cpp \
+            software/xiao_optical_flow/test/test_optical_flow/test_main.cpp \
+            -o /tmp/test_optical_flow
+          /tmp/test_optical_flow

@@ -1,0 +1,40 @@
+# KiCad editor-local files
+*.kicad_prl
+~*.lck
+.history/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# PlatformIO
+.pio/
+.vscode/.browse.c_cpp.db*
+
+# Local runtime configuration and credentials
+software/pi/config/local.toml
+software/pi/.env
+*.secret
+
+# Runtime logs/state
+logs/
+*.log
+*.pid
+
+# Temporary inspection artifacts
+report.txt
+probe2.py
+probe_fp.py
+drc.rpt
+drc_all.rpt
+render_top.png
+render_bottom.png
+render_a3_top_new.png
+assembly_*_preview.png

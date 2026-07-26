@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>drone_power_hub A3 組立説明書</title>
+  <style>
+    :root {
+      --ink: #122133;
+      --muted: #5f6c7b;
+      --blue: #1677ff;
+      --yellow: #ffca28;
+      --green: #00a86b;
+      --red: #e53935;
+      --paper: #f4f7fb;
+      --card: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+      line-height: 1.65;
+    }
+    main { max-width: 1120px; margin: 0 auto; padding: 28px; }
+    .page {
+      background: var(--card);
+      border-radius: 22px;
+      box-shadow: 0 12px 36px rgba(23, 38, 61, .10);
+      margin: 0 0 28px;
+      padding: 34px 40px;
+      overflow: hidden;
+    }
+    .cover {
+      min-height: 650px;
+      color: white;
+      background: linear-gradient(145deg, #075985, #0f766e 58%, #115e59);
+      display: grid;
+      align-content: center;
+    }
+    .cover h1 { font-size: clamp(36px, 7vw, 78px); line-height: 1.06; margin: 0; }
+    .cover .rev {
+      display: inline-block;
+      width: fit-content;
+      margin-bottom: 22px;
+      padding: 7px 16px;
+      color: #0f5132;
+      background: #b7f7da;
+      border-radius: 999px;
+      font-size: 20px;
+      font-weight: 900;
+    }
+    .cover p { font-size: 22px; max-width: 760px; }
+    h2 { font-size: 34px; line-height: 1.2; margin: 0 0 22px; }
+    h3 { margin-top: 26px; }
+    .step-title { display: flex; gap: 18px; align-items: center; }
+    .step-number {
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      width: 70px;
+      height: 70px;
+      color: #102133;
+      background: var(--yellow);
+      border: 5px solid #102133;
+      border-radius: 18px;
+      font-size: 38px;
+      font-weight: 1000;
+      line-height: 1;
+    }
+    .hero-img, .step-img {
+      width: 100%;
+      display: block;
+      margin: 22px auto;
+      border: 1px solid #dce4ee;
+      border-radius: 16px;
+      background: #e5e7eb;
+    }
+    .parts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 18px 0;
+      padding: 16px;
+      border: 3px solid #dce4ee;
+      border-radius: 16px;
+      background: #f8fafc;
+    }
+    .part {
+      padding: 7px 12px;
+      border: 2px solid #8da2b8;
+      border-radius: 10px;
+      background: white;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .qty {
+      display: inline-grid;
+      place-items: center;
+      min-width: 26px;
+      height: 26px;
+      margin-left: 6px;
+      border-radius: 50%;
+      color: white;
+      background: #122133;
+      font-size: 13px;
+    }
+    .warn, .ok, .stop, .tip {
+      margin: 18px 0;
+      padding: 16px 20px;
+      border-left: 8px solid;
+      border-radius: 10px;
+    }
+    .warn { background: #fff4d6; border-color: #f9a825; }
+    .stop { background: #ffebee; border-color: var(--red); }
+    .ok { background: #e8f8f1; border-color: var(--green); }
+    .tip { background: #eaf3ff; border-color: var(--blue); }
+    .icon { font-size: 24px; margin-right: 8px; }
+    .check {
+      margin-top: 20px;
+      padding: 13px 17px;
+      border: 3px dashed #8da2b8;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: 800;
+    }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .card {
+      padding: 18px;
+      border: 2px solid #dce4ee;
+      border-radius: 14px;
+      background: #fff;
+    }
+    .card h3 { margin: 0 0 8px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+    th, td { padding: 10px 12px; border: 1px solid #cbd5e1; vertical-align: top; }
+    th { background: #eaf0f7; text-align: left; }
+    code {
+      padding: 2px 5px;
+      border-radius: 5px;
+      background: #edf2f7;
+      font-family: ui-monospace, Consolas, monospace;
+    }
+    .arrow { font-size: 38px; font-weight: 1000; color: var(--red); }
+    .polarity {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 18px 0;
+    }
+    .polarity .card { text-align: center; }
+    .polarity strong { display: block; font-size: 21px; }
+    .small { color: var(--muted); font-size: 14px; }
+    .wire-red { color: #c62828; font-weight: 900; }
+    .wire-black { color: #111827; font-weight: 900; }
+    .wire-yellow { color: #a16207; font-weight: 900; }
+    .wire-blue { color: #1d4ed8; font-weight: 900; }
+    ol.steps li { margin-bottom: 11px; }
+    a { color: #075bbd; }
+    @media (max-width: 760px) {
+      main { padding: 10px; }
+      .page { padding: 24px 18px; border-radius: 12px; }
+      .grid, .polarity { grid-template-columns: 1fr; }
+      h2 { font-size: 27px; }
+    }
+    @media print {
+      @page { size: A4 portrait; margin: 8mm; }
+      body { background: white; }
+      main { max-width: none; padding: 0; }
+      .page {
+        min-height: 0;
+        margin: 0;
+        padding: 5mm 6mm;
+        border-radius: 0;
+        box-shadow: none;
+        break-after: page;
+        page-break-after: always;
+      }
+      .cover { min-height: 279mm; }
+      body { font-size: 10pt; line-height: 1.35; }
+      h2 { margin-bottom: 3mm; font-size: 22pt; }
+      h3 { margin-top: 3mm; margin-bottom: 1mm; }
+      .step-title { gap: 3mm; }
+      .step-number {
+        width: 14mm;
+        height: 14mm;
+        border-width: 1mm;
+        border-radius: 3mm;
+        font-size: 22pt;
+      }
+      .hero-img, .step-img {
+        max-height: 105mm;
+        width: 100%;
+        object-fit: contain;
+        margin: 3mm auto;
+      }
+      .parts { gap: 2mm; margin: 2mm 0; padding: 2mm; border-width: .6mm; }
+      .part { padding: 1mm 2mm; border-width: .4mm; }
+      .warn, .ok, .stop, .tip { margin: 2mm 0; padding: 2mm 3mm; border-left-width: 2mm; }
+      .check { margin-top: 2mm; padding: 2mm 3mm; border-width: .6mm; }
+      .grid, .polarity { gap: 2mm; margin: 2mm 0; }
+      .card { padding: 2mm 3mm; border-radius: 2mm; }
+      table { margin: 2mm 0; font-size: 8.5pt; line-height: 1.25; }
+      th, td { padding: 1.4mm 2mm; }
+      ol, ul { margin-top: 1mm; margin-bottom: 1mm; }
+      ol.steps li { margin-bottom: 1mm; }
+      p { margin: 1.5mm 0; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <section class="page cover">
+    <span class="rev">REV A3 / 37 PARTS / TOP SIDE ONLY</span>
+    <h1>drone_power_hub<br>組立説明書</h1>
+    <p>部品を1種類ずつ置いて、各ページのチェックを通過してから次へ進む、レゴ方式の手はんだ手順です。</p>
+    <p><strong>基板の文字が普通に読めて、2S INが左、外付けLED端子が右</strong>になる向きで全図を描いています。</p>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">0</div><h2>最初に基板の版と道具を確認</h2></div>
+    <img class="hero-img" src="render_a3_top.png" alt="完成したdrone_power_hub A3の表面">
+    <div class="stop"><span class="icon">✋</span><strong>基板中央に「drone_power_hub A3」と印刷されていない場合は、この説明書を使わず止めてください。</strong></div>
+    <div class="grid">
+      <div class="card">
+        <h3>必要な道具</h3>
+        <ul>
+          <li>温度調整式はんだごて、細いこて先</li>
+          <li>0.3〜0.6 mmはんだ、フラックス</li>
+          <li>先細ピンセット、ニッパー</li>
+          <li>拡大鏡またはスマホのマクロ撮影</li>
+          <li>導通ブザー付きテスター</li>
+          <li>電流制限付き安定化電源</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>作業ルール</h3>
+        <ul>
+          <li>バッテリー、UBEC、Pi、XIAOはまだ接続しない</li>
+          <li>部品袋を値ごとに分け、一度に1袋だけ開ける</li>
+          <li>静電気を逃がしてからMOSFETを触る</li>
+          <li>換気し、保護メガネを使う</li>
+        </ul>
+      </div>
+    </div>
+    <div class="tip"><strong>初心者向けの付け方：</strong>片方のパッドだけ予備はんだ → ピンセットで部品を置く → そのパッドを再加熱して固定 → 反対側をはんだ → 最初の側を仕上げます。</div>
+    <div class="check">□ BOMの部品が37個ある　□ 基板はA3　□ 電源類は未接続</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">1</div><h2>10 µFの小さいコンデンサを6個</h2></div>
+    <div class="parts"><span class="part">10 µF / 25 V / X7R / 0805 <span class="qty">6</span></span></div>
+    <img class="step-img" src="assembly_assets/step_01_mlcc.svg" alt="C2 C4 C5 C6 C7 C8の配置">
+    <p><strong>C2、C4、C5、C6、C7、C8</strong>は全部同じ部品です。セラミックコンデンサなので向きはありません。</p>
+    <div class="warn">電解コンデンサC1/C3と混ぜないでください。ここでは米粒くらいの四角い0805だけを使います。</div>
+    <div class="check">□ 6個すべて実装　□ 隣のパッドとのはんだブリッジなし</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">2</div><h2>抵抗を値ごとに実装</h2></div>
+    <div class="parts">
+      <span class="part">0 Ω: R11 R12 <span class="qty">2</span></span>
+      <span class="part">100 Ω: R7 R8 <span class="qty">2</span></span>
+      <span class="part">220 Ω: R5 R6 <span class="qty">2</span></span>
+      <span class="part">1 kΩ: R1 <span class="qty">1</span></span>
+      <span class="part">4.7 kΩ: R3 R4 <span class="qty">2</span></span>
+      <span class="part">10 kΩ: R13 R14 R15 <span class="qty">3</span></span>
+      <span class="part">100 kΩ: R9 R10 R16 R17 <span class="qty">4</span></span>
+    </div>
+    <img class="step-img" src="assembly_assets/step_02_resistors.svg" alt="すべての0805抵抗の値別配置">
+    <p>抵抗に向きはありません。袋のラベルかテスターで値を確認し、<strong>1種類を全部置いてから次の値</strong>へ進みます。</p>
+    <div class="stop"><strong>R11とR12は0 Ωです。</strong>今回は「抵抗内蔵5 V LEDモジュール」を使うため、ここを100 Ωなどに変更しません。</div>
+    <div class="tip">JP1とJP2は部品ではありません。今は、上側中央の小さな2つのはんだジャンパーを<strong>開いたまま</strong>にします。</div>
+    <div class="check">□ 抵抗16個　□ R11/R12は0 Ω　□ JP1/JP2は未ブリッジ</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">3</div><h2>小さいMOSFETを3個</h2></div>
+    <div class="parts"><span class="part">AO3400A / SOT-23 <span class="qty">3</span></span></div>
+    <img class="step-img" src="assembly_assets/step_03_sot23.svg" alt="Q1 Q2 Q3 AO3400Aの配置">
+    <p>Q1、Q2、Q3は同じ向きです。基板の文字を普通に読める向きで、<strong>2本脚側を左、1本脚側を右</strong>にします。</p>
+    <div class="polarity">
+      <div class="card"><strong>左上</strong>pin 1 / Gate<br><span class="small">基板の小さい三角側</span></div>
+      <div class="card"><strong>左下</strong>pin 2 / Source</div>
+      <div class="card"><strong>右中央</strong>pin 3 / Drain</div>
+      <div class="card"><strong>Q1/Q2/Q3</strong>全部この向き</div>
+    </div>
+    <div class="warn">AO3400A以外の代替品は、同じSOT-23でもG/S/D配列が違う場合があります。型番が違えば実装前にデータシート確認が必要です。</div>
+    <div class="check">□ 3個とも2本脚が左　□ 各3ピンが独立している</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">4</div><h2>電源ICを向きどおりに置く</h2></div>
+    <div class="parts">
+      <span class="part">AO4407A / SO-8 <span class="qty">2</span></span>
+      <span class="part">AZ1117CH2-3.3 / SOT-223 <span class="qty">1</span></span>
+    </div>
+    <img class="step-img" src="assembly_assets/step_04_power_ics.svg" alt="Q4 Q5 U1の配置とpin1方向">
+    <div class="stop"><span class="icon">⚠</span><strong>ここが最重要の向きです。</strong>AO4407A表面の小さな丸・くぼみは「実チップのpin 1」です。型番文字を読む向きだけで判断しません。</div>
+    <table>
+      <thead><tr><th>部品</th><th>部品のpin 1マーク</th><th>見分け方</th></tr></thead>
+      <tbody>
+        <tr><td>Q4 AO4407A</td><td><strong>右上 ↗</strong></td><td>8本脚、基板左中央の上側</td></tr>
+        <tr><td>Q5 AO4407A</td><td><strong>左下 ↙</strong></td><td>8本脚、基板左下の5V入力側</td></tr>
+        <tr><td>U1 AZ1117</td><td><strong>右下 ↘</strong></td><td>大きい放熱タブが左、3本の小さい脚が右</td></tr>
+      </tbody>
+    </table>
+    <div class="warn">AO4407Aは実ピン1〜3=Source、4=Gate、5〜8=Drainの品を使います。印や型番が読めない部品は実装せず、袋の写真を確認してください。</div>
+    <div class="check">□ Q4の印は右上　□ Q5の印は左下　□ U1の大タブは左</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">5</div><h2>帯の向きを合わせてダイオード4個</h2></div>
+    <div class="parts">
+      <span class="part">SMAJ10A: D2 <span class="qty">1</span></span>
+      <span class="part">SS34: D3 D4 <span class="qty">2</span></span>
+      <span class="part">SMAJ5.0A: D5 <span class="qty">1</span></span>
+    </div>
+    <img class="step-img" src="assembly_assets/step_05_diodes.svg" alt="D2 D3 D4 D5のカソード帯方向">
+    <table>
+      <thead><tr><th>部品</th><th>黒/白の帯（Cathode）</th></tr></thead>
+      <tbody>
+        <tr><td>D2 SMAJ10A</td><td><span class="arrow">←</span> 左</td></tr>
+        <tr><td>D3 SS34</td><td><span class="arrow">→</span> 右</td></tr>
+        <tr><td>D4 SS34</td><td><span class="arrow">→</span> 右</td></tr>
+        <tr><td>D5 SMAJ5.0A</td><td><span class="arrow">←</span> 左</td></tr>
+      </tbody>
+    </table>
+    <div class="stop">D2/D5とD3/D4は同じ外形でも別部品です。袋を混ぜないでください。</div>
+    <div class="check">□ 左向き2個・右向き2個　□ D2/D5の型番を入れ替えていない</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">6</div><h2>背の高い部品を最後に実装</h2></div>
+    <div class="parts">
+      <span class="part">MF-R500: F1 <span class="qty">1</span></span>
+      <span class="part">赤3 mm LED: LED1 <span class="qty">1</span></span>
+      <span class="part">470 µF 16 V: C1 C3 <span class="qty">2</span></span>
+      <span class="part">2連DIP: SW1 <span class="qty">1</span></span>
+    </div>
+    <img class="step-img" src="assembly_assets/step_06_through_hole.svg" alt="F1 LED1 C1 C3 SW1の配置と向き">
+    <table>
+      <thead><tr><th>部品</th><th>向き</th></tr></thead>
+      <tbody>
+        <tr><td>F1</td><td>極性なし。基板の白い長方形内に収める</td></tr>
+        <tr><td>LED1</td><td><strong>短い脚・平らな側・Cathodeを上側の四角パッド（−）</strong>へ。長い脚は下側の丸パッド（＋）</td></tr>
+        <tr><td>C1 / C3</td><td><strong>長い＋脚を左側の＋印</strong>へ。缶の「−」帯は右側</td></tr>
+        <tr><td>SW1</td><td>pin 1印を左上の四角パッドへ。部品のON側を基板図とそろえる</td></tr>
+      </tbody>
+    </table>
+    <p>裏面で脚を軽く外側へ開いて固定し、はんだ付け後にニッパーで切ります。電解コンデンサは基板から1〜2 mm浮かせても構いません。</p>
+    <div class="tip"><strong>SW1は「ON=0」</strong>です。各スイッチをONにすると対応するID線がGNDになり0、OFFならプルアップされ1です。初回通電は両方OFFで構いません。</div>
+    <div class="check">□ C1/C3の＋は左　□ LEDの短い脚は上の四角穴　□ 背面の脚を切った</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">7</div><h2>電源を入れずに検査</h2></div>
+    <img class="step-img" src="assembly_assets/all_parts.svg" alt="全部品の照合図">
+    <ol class="steps">
+      <li>スマホで表裏を拡大撮影し、各ICの脚の間にはんだ玉がないか見る。</li>
+      <li>テスターを導通モードにし、<strong>J3の＋と−</strong>を測る。</li>
+      <li>一瞬鳴って止まることはコンデンサ充電で起こり得ます。鳴り続ける場合は通電しません。</li>
+      <li>J1の＋と−、TP2（5V）とGND、TP3（3V3）とGNDも同様に確認する。</li>
+      <li>JP1/JP2が意図せずはんだでつながっていないことを確認する。</li>
+    </ol>
+    <div class="stop"><strong>導通ブザーが鳴り続ける、0〜数Ωのまま、ICの向きが不明</strong>のどれかなら、ここで止めて基板の表裏写真を撮ってください。</div>
+    <div class="check">□ 5V-GND短絡なし　□ 3V3-GND短絡なし　□ 全37部品を図と照合</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">8</div><h2>5Vだけで最初の通電試験</h2></div>
+    <div class="stop"><span class="icon">⚡</span>この段階では2S、Pi、XIAO、FC、LEDモジュールを接続しません。</div>
+    <ol class="steps">
+      <li>安定化電源を<strong>5.0 V、電流制限0.20 A</strong>にする。</li>
+      <li>電源OFFのまま、J3「5V IN FROM UBEC」の<strong>左四角＋</strong>へ赤線、<strong>右丸−</strong>へ黒線を接続する。</li>
+      <li>電源ON。すぐ電流制限になる、煙、異臭、急な発熱があれば即OFF。</li>
+      <li>TP2-GNDを測定：目標<strong>4.8〜5.2 V</strong>。</li>
+      <li>TP3-GNDを測定：目標<strong>3.2〜3.4 V</strong>。</li>
+      <li>30秒後にQ5、U1、D5へ指を近づけ、異常発熱がないことを確認する。</li>
+    </ol>
+    <div class="warn">LED1はバッテリー側表示なので、J3へ5Vだけ入れた試験では点灯しなくて正常です。</div>
+    <div class="ok"><strong>合格：</strong>電流が安定し、TP2とTP3が範囲内で、発熱・臭いなし。</div>
+    <div class="check">□ TP2 = _____ V　□ TP3 = _____ V　□ 無負荷電流 = _____ mA</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">9</div><h2>UBECと2S側を配線</h2></div>
+    <div class="grid">
+      <div class="card">
+        <h3>左上 J1：2S IN</h3>
+        <p><span class="wire-red">上の四角＋</span>：2S分岐の＋<br><span class="wire-black">下の丸−</span>：2S分岐の−</p>
+      </div>
+      <div class="card">
+        <h3>左中央 J2：TO UBEC IN</h3>
+        <p><span class="wire-red">四角＋</span>：UBEC入力＋<br><span class="wire-black">丸−</span>：UBEC入力−</p>
+      </div>
+      <div class="card">
+        <h3>左下 J3：5V FROM UBEC</h3>
+        <p><span class="wire-red">左の四角＋</span>：UBEC出力5V＋<br><span class="wire-black">右の丸−</span>：UBEC出力GND</p>
+      </div>
+      <div class="card">
+        <h3>線の太さ</h3>
+        <p>J1/J2：AWG20〜22<br>J3：AWG22〜24<br>信号：AWG28〜30</p>
+      </div>
+    </div>
+    <p>線は、対応する丸いストレインリリーフ穴へ一度通し、パッド側へ戻してからはんだ付けします。はんだ接合部へ引張力を直接かけません。</p>
+    <div class="stop"><strong>ESC・モータの主電流はこの基板を通しません。</strong>J1はバッテリー分岐の細い別枝です。FCもこの基板の5Vから給電しません。</div>
+    <div class="tip">初試験はバッテリーではなく、7.4〜8.4 V・0.2 A制限の安定化電源をJ1へ使います。LED1点灯、UBEC出力5V、TP2/TP3を再確認します。</div>
+    <div class="check">□ UBEC極性を3回確認　□ 線を固定穴へ通した　□ ESC電流は別系統</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">10</div><h2>Pi Zero 2 WをJ4へ接続</h2></div>
+    <p>基板上端のJ4は、基板の文字を読める向きで<strong>左から</strong>次の順です。</p>
+    <table>
+      <thead><tr><th>J4</th><th>Pi Zero 2 Wの物理ピン</th><th>信号</th></tr></thead>
+      <tbody>
+        <tr><td>5V, 5V</td><td>pin 2, pin 4</td><td>5V電源を2本に分流</td></tr>
+        <tr><td>G, G</td><td>pin 6, pin 9</td><td>GNDを2本</td></tr>
+        <tr><td>TX</td><td>pin 8 / GPIO14</td><td>Pi UART TX</td></tr>
+        <tr><td>RX</td><td>pin 10 / GPIO15</td><td>Pi UART RX</td></tr>
+        <tr><td>SDA</td><td>pin 3 / GPIO2</td><td>I2C SDA</td></tr>
+        <tr><td>SCL</td><td>pin 5 / GPIO3</td><td>I2C SCL</td></tr>
+        <tr><td>LR</td><td>pin 11 / GPIO17</td><td>赤LED制御：HighでOFF</td></tr>
+        <tr><td>LB</td><td>pin 13 / GPIO27</td><td>青LED制御：HighでON</td></tr>
+      </tbody>
+    </table>
+    <div class="warn">Pi GPIOは3.3V専用です。5VをTX/RX/SDA/SCL/LR/LBへ接続しません。</div>
+    <p>最初は5V/GNDだけを接続して起動確認し、その後、電源OFFで信号線を追加します。</p>
+    <div class="check">□ 5V/GNDをテスターで追跡　□ TXとRXを表どおり接続　□ 起動確認後に信号追加</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">11</div><h2>XIAO Senseを前後へ接続</h2></div>
+    <p>J6 = <strong>FLOW_FRONT</strong>、J7 = <strong>FLOW_REAR</strong>。どちらも左から <code>5V / G / SDA / SCL / TX / RX / SY</code> です。</p>
+    <table>
+      <thead><tr><th>基板 J6/J7</th><th>XIAO ESP32S3 Sense</th><th>備考</th></tr></thead>
+      <tbody>
+        <tr><td>5V</td><td>5V</td><td>基板のD3/D4で逆流保護済み</td></tr>
+        <tr><td>G</td><td>GND</td><td>必須</td></tr>
+        <tr><td>SDA</td><td>D4 / GPIO5</td><td>I2C SDA</td></tr>
+        <tr><td>SCL</td><td>D5 / GPIO6</td><td>I2C SCL</td></tr>
+        <tr><td>TX</td><td>D6 / GPIO43 TX</td><td>XIAO送信</td></tr>
+        <tr><td>RX</td><td>D7 / GPIO44 RX</td><td>XIAO受信</td></tr>
+        <tr><td>SY</td><td>D1 / GPIO2</td><td>推奨SYNC。使わないなら未接続可</td></tr>
+      </tbody>
+    </table>
+    <div class="tip">まずI2Cで2台を使うなら、FRONTとREARのファームウェアへ別々のI2Cアドレスを設定します。J9/J11のUART補助パッドはデバッグまたは別UART用で、最初は未接続でも構いません。</div>
+    <ol class="steps">
+      <li>カメラを下向きにし、FRONTを機体前、REARを機体後ろへ固定。</li>
+      <li>基板電源OFFでFRONTだけ接続して起動。</li>
+      <li>電源OFF後にREARを追加して起動。</li>
+      <li>カメラのレンズ中心、光軸方向、前後間距離を記録。</li>
+    </ol>
+    <div class="warn">基板給電中にUSB-Cも使う場合、抜き差しは一度電源OFFで行ってください。5VとGNDを逆にするとXIAOを破損します。</div>
+    <div class="check">□ FRONT/REARを混同していない　□ カメラ下向き　□ 1台ずつ起動確認</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">12</div><h2>FCと外付け競技LED</h2></div>
+    <div class="grid">
+      <div class="card">
+        <h3>J5：Kakute H7 Mini</h3>
+        <p><code>G</code> → FC GND<br><code>FC_RX</code> → FCのRX<br><code>FC_TX</code> → FCのTX</p>
+        <div class="stop"><strong>5V線はありません。</strong>FCはVBAT/ESC側の正規給電を使用します。</div>
+      </div>
+      <div class="card">
+        <h3>J12：抵抗内蔵5V LED</h3>
+        <p><code>R−</code> 赤モジュール−<br><code>R＋</code> 赤モジュール＋<br><code>B＋</code> 青モジュール＋<br><code>B−</code> 青モジュール−</p>
+        <div class="warn">裸LEDは禁止。定格5V・抵抗内蔵品だけを接続します。</div>
+      </div>
+    </div>
+    <p>J12は基板右上から下へ <code>R− / R＋ / B＋ / B−</code>。LED線も右上の固定穴へ通してからはんだ付けします。</p>
+    <table>
+      <thead><tr><th>状態</th><th>赤</th><th>青</th></tr></thead>
+      <tbody>
+        <tr><td>Pi未起動・GPIO未設定</td><td>点灯</td><td>消灯</td></tr>
+        <tr><td>LR = High</td><td>消灯</td><td>—</td></tr>
+        <tr><td>LB = High</td><td>—</td><td>点灯</td></tr>
+      </tbody>
+    </table>
+    <div class="check">□ FCへ5Vをつないでいない　□ J12の＋/−確認　□ 赤デフォルトONを確認</div>
+  </section>
+
+  <section class="page">
+    <div class="step-title"><div class="step-number">✓</div><h2>飛行前の最終チェック</h2></div>
+    <div class="grid">
+      <div class="card">
+        <h3>電気</h3>
+        <p>□ 5V = _____ V<br>□ 3V3 = _____ V<br>□ Pi起動時最低5V = _____ V<br>□ 3A負荷時の発熱確認<br>□ 全GND共通<br>□ FCへの5Vなし</p>
+      </div>
+      <div class="card">
+        <h3>機械</h3>
+        <p>□ 全配線にストレインリリーフ<br>□ 裏面の脚がフレームへ接触しない<br>□ 熱収縮チューブ/絶縁<br>□ プロペラから配線が離れている<br>□ XIAOカメラ固定</p>
+      </div>
+      <div class="card">
+        <h3>通信</h3>
+        <p>□ FC UART送受信<br>□ FRONTフレーム受信<br>□ REARフレーム受信<br>□ 別I2Cアドレス<br>□ SYNCの時刻差を記録</p>
+      </div>
+      <div class="card">
+        <h3>飛行前ログ</h3>
+        <p>□ 静止<br>□ 前後純並進<br>□ 左右純並進<br>□ 純ヨー<br>□ 高度変化<br>□ LEDフェイルセーフ</p>
+      </div>
+    </div>
+    <div class="stop"><strong>最初の通電・通信試験はプロペラを外して行います。</strong>ベンチ試験が全部通るまで飛行に使いません。</div>
+    <h3>公式ピン資料</h3>
+    <ul class="small">
+      <li><a href="https://www.raspberrypi.com/documentation/computers/raspberry-pi.html">Raspberry Pi公式：40ピンGPIO、UART、I2C</a></li>
+      <li><a href="https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/">Seeed公式：XIAO ESP32S3 Senseピン表</a></li>
+      <li><a href="https://docs.holybro.com/autopilot/kakute-h7-v1-v2-mini/kakute-h7-mini">Holybro公式：Kakute H7 Miniピン図</a></li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>

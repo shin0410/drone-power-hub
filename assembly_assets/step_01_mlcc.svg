@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1768 1176" role="img"
+     aria-label="STEP 1: 10uF 0805 ceramic capacitors">
+  <title>STEP 1: 10uF 0805 ceramic capacitors</title>
+  <style>
+    .part-marker text {
+      fill: white;
+      font: 700 22px "Noto Sans JP", "Yu Gothic", sans-serif;
+    }
+  </style>
+  <image x="0" y="0" width="1768" height="1176"
+         href="../render_a3_top.png" xlink:href="../render_a3_top.png"/>
+  <rect x="304" y="212" width="1158" height="751" rx="8"
+        fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+  
+  <g class="part-marker">
+    <circle cx="610.2" cy="564.1" r="25" fill="#ff9d00"
+            fill-opacity="0.13" stroke="#ff9d00" stroke-width="8"/>
+    <line x1="610.2" y1="527.1" x2="610.2" y2="539.1"
+          stroke="#ff9d00" stroke-width="5"/>
+    <rect x="547.7" y="495.1" width="125.0" height="34"
+          rx="12" fill="#102133" stroke="#ff9d00" stroke-width="3"/>
+    <text x="610.2" y="519.1"
+          text-anchor="middle">C2  10u</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="727.4" cy="493.9" r="25" fill="#ff9d00"
+            fill-opacity="0.13" stroke="#ff9d00" stroke-width="8"/>
+    <line x1="727.4" y1="456.9" x2="727.4" y2="468.9"
+          stroke="#ff9d00" stroke-width="5"/>
+    <rect x="664.9" y="424.9" width="125.0" height="34"
+          rx="12" fill="#102133" stroke="#ff9d00" stroke-width="3"/>
+    <text x="727.4" y="448.9"
+          text-anchor="middle">C4  10u</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="1356.9" cy="763.8" r="25" fill="#ff9d00"
+            fill-opacity="0.13" stroke="#ff9d00" stroke-width="8"/>
+    <line x1="1356.9" y1="726.8" x2="1356.9" y2="738.8"
+          stroke="#ff9d00" stroke-width="5"/>
+    <rect x="1294.4" y="694.8" width="125.0" height="34"
+          rx="12" fill="#102133" stroke="#ff9d00" stroke-width="3"/>
+    <text x="1356.9" y="718.8"
+          text-anchor="middle">C5  10u</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="852.3" cy="337.8" r="25" fill="#ff9d00"
+            fill-opacity="0.13" stroke="#ff9d00" stroke-width="8"/>
+    <line x1="852.3" y1="300.8" x2="852.3" y2="312.8"
+          stroke="#ff9d00" stroke-width="5"/>
+    <rect x="789.8" y="268.8" width="125.0" height="34"
+          rx="12" fill="#102133" stroke="#ff9d00" stroke-width="3"/>
+    <text x="852.3" y="292.8"
+          text-anchor="middle">C6  10u</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="743.0" cy="774.8" r="25" fill="#ff9d00"
+            fill-opacity="0.13" stroke="#ff9d00" stroke-width="8"/>
+    <line x1="743.0" y1="737.8" x2="743.0" y2="749.8"
+          stroke="#ff9d00" stroke-width="5"/>
+    <rect x="680.5" y="705.8" width="125.0" height="34"
+          rx="12" fill="#102133" stroke="#ff9d00" stroke-width="3"/>
+    <text x="743.0" y="729.8"
+          text-anchor="middle">C7  10u</text>
+  </g>
+
+  <g class="part-marker">
+    <circle cx="866.4" cy="827.8" r="25" fill="#ff9d00"
+            fill-opacity="0.13" stroke="#ff9d00" stroke-width="8"/>
+    <line x1="866.4" y1="790.8" x2="866.4" y2="802.8"
+          stroke="#ff9d00" stroke-width="5"/>
+    <rect x="803.9" y="758.8" width="125.0" height="34"
+          rx="12" fill="#102133" stroke="#ff9d00" stroke-width="3"/>
+    <text x="866.4" y="782.8"
+          text-anchor="middle">C8  10u</text>
+  </g>
+</svg>
